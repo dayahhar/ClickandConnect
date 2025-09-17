@@ -1,0 +1,9 @@
+userID,username,risk_level,risk_factors,suspicious_flag,status
+10,syasyaIwani,LOW,[],NO,active
+11,aqilahMdAli,LOW,[],NO,active
+12,najihah07,HIGH,['Excessive extreme ratings'],YES,active
+13,nurinaSyaz,LOW,[],NO,active
+15,afrinaRahman,LOW,[],NO,active
+16,dayahRahman,LOW,[],NO,active
+18,ikhwanYusuf,LOW,[],NO,banned
+23,syahira,LOW,[],YES,active

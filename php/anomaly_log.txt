@@ -1,0 +1,96 @@
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+BANNED: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+BANNED: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+BANNED: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+OK: User 23
+OK: User 10
+OK: User 11
+SUSPICIOUS (but not bursty enough): 12
+OK: User 13
+OK: User 15
+OK: User 16
+OK: User 18
+WARNING: User 23
